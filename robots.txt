@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pranamiinfotech.github.io/ISKCON-Enterprise/sitemap.xml
