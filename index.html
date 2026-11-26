@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Royal Enterprise | GST Invoice Generator</title>
-<meta name="royal-enterprise-build" content="whatsapp-mobile-file-share-v4.7-invoice-layout">
+<title>ISKCON Enterprise | GST Invoice Generator</title>
+<meta name="iskcon-enterprise-build" content="whatsapp-mobile-file-share-v4.7-invoice-layout">
 <style>
 :root{--blue:#145b91;--blue2:#dcebf6;--ink:#172b3a;--muted:#5e6d78;--line:#7c9db5;--paper:#fff;--bg:#eef3f7}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Arial,Helvetica,sans-serif}
@@ -44,7 +44,7 @@ table{width:100%;border-collapse:collapse}th,td{border:1px solid #b9cbd8;padding
 /* Google Drive integration panel */
 #driveStatus{min-height:38px;display:flex;align-items:center;font-weight:700}
 #googleDrivePanel .actions{margin-top:10px}
-/* Royal Enterprise reference-sheet refinement */
+/* ISKCON Enterprise reference-sheet refinement */
 .invoice-paper{width:100%;max-width:790px;min-height:1120px;margin:0 auto;padding:8px;border:3px double #1596c7;color:#151515;font-family:Georgia,"Times New Roman",serif;font-size:13px;box-shadow:0 2px 12px #173b5518}
 .inv-top{border:2px solid #1596c7;padding:5px 8px 7px;margin:0 0 3px;text-align:center;position:relative;background:#fff}
 .inv-headline{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:bold;padding:0 5px 3px}
@@ -156,12 +156,12 @@ table{width:100%;border-collapse:collapse}th,td{border:1px solid #b9cbd8;padding
 #adminLogoutBtn{white-space:nowrap}
 
 
-/* Version 4: role-based login and full Royal Enterprise invoice grid */
+/* Version 4: role-based login and full ISKCON Enterprise invoice grid */
 .login-overlay{position:fixed;inset:0;z-index:10000;background:rgba(9,28,43,.82);display:flex;align-items:center;justify-content:center;padding:18px}
 .login-card{width:min(100%,400px);background:#fff;border-radius:14px;padding:26px;box-shadow:0 18px 60px #0007;color:#173247}
 .login-card h2{text-align:center;margin:8px 0 4px}.login-card label{display:block;margin:12px 0 5px;font-weight:700}
 .login-card input{width:100%;padding:11px;border:1px solid #b8cad7;border-radius:7px;font:inherit}
-.login-logo{display:flex;justify-content:center;margin-bottom:8px}.login-logo img{width:86px;height:86px;object-fit:contain}
+.login-logo{display:flex;justify-content:center;margin-bottom:8px}.login-logo img{width:190px;height:126px;object-fit:contain}
 .login-error{color:#b42318;font-weight:700;min-height:20px;margin:8px 0 0}.login-hint{text-align:center;font-size:12px;line-height:1.45;margin-top:12px}
 .header-session{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;flex-wrap:wrap}.header-session button{background:#e7eef4;color:#173c58;border:1px solid #c5d5e1}
 .inv-logo{width:72px;height:72px;border:0;border-radius:0;background:transparent;display:flex;align-items:center;justify-content:center;margin:auto}
@@ -283,15 +283,52 @@ table{width:100%;border-collapse:collapse}th,td{border:1px solid #b9cbd8;padding
   }
 }
 
+
+/* ISKCON Enterprise branding: royal blue and gold */
+:root{--blue:#243b9b;--blue2:#f8edc2;--ink:#17213f;--muted:#667085;--line:#c6a544;--paper:#fff;--bg:#f3f5fb}
+header{background:#182a82}
+.app-brand{display:flex;align-items:center;gap:12px;min-width:0}
+.app-brand img{width:62px;height:44px;object-fit:contain;flex:0 0 auto}
+header h1{color:#f5d878}
+nav button.active{background:#182a82}
+button,.btn{background:#243b9b}
+h2,h3{color:#243b9b}
+.inv-brandband{background:linear-gradient(135deg,#182a82,#263fa5)!important;border:2px solid #d8b84d!important;grid-template-columns:112px minmax(0,1fr) 145px!important}
+.inv-brandband .brand{color:#f5d878!important;text-shadow:0 1px 1px #080f42!important}
+.inv-logo{width:105px!important;height:72px!important;border:0!important;border-radius:0!important}
+.inv-logo img{width:100%;height:100%;object-fit:contain}
+.inv-address{border-top-color:#c6a544!important}
+.inv-box,.inv-bank,.inv-vehicle,.inv-gstpan,.inv-words,.inv-terms,.inv-sign,.inv-table th,.inv-table td,.inv-totals td{border-color:#c6a544!important}
+.inv-table th{background:#f8edc2!important;color:#182a82!important}
+.inv-table tbody tr:last-child td{border-bottom-color:#c6a544!important}
+.inv-billrow{border-bottom:1px solid #c6a544!important}
+.inv-billrow:last-child{border:0!important}
+.inv-table .inv-product-group:not(:last-of-type) td{border-bottom:1px solid #c6a544!important}
+.inv-totals td{border-color:#c6a544!important}
+.inv-totals .grand td{background:#f8edc2!important;color:#182a82}
+.developer-footer a{color:#243b9b}
+@media(max-width:650px){
+ .app-brand img{width:48px;height:34px}
+ .inv-brandband{grid-template-columns:68px minmax(0,1fr) 82px!important;gap:3px;padding:3px 4px!important}
+ .inv-logo{width:65px!important;height:46px!important}
+ .inv-brandband .brand{font-size:clamp(15px,4.2vw,23px)!important;white-space:normal!important;line-height:1.08}
+ .inv-phone{font-size:10px}
+}
+@media print{
+ .inv-brandband{background:#182a82!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .inv-brandband .brand{color:#f5d878!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .inv-table th,.inv-table td{border-color:#c6a544!important}
+}
+
 </style>
 </head>
 <body>
-<header><div><h1>Royal Enterprise</h1><small>GST Tax Invoice Generator · INR</small></div><div class="header-session"><span id="loggedInLabel">Not signed in</span><button id="logoutBtn" class="secondary">Logout</button></div></header>
+<header><div class="app-brand"><img src="iskcon-enterprise-logo.png" alt="ISKCON Enterprise logo"><div><h1>ISKCON Enterprise</h1><small>GST Tax Invoice Generator · INR</small></div></div><div class="header-session"><span id="loggedInLabel">Not signed in</span><button id="logoutBtn" class="secondary">Logout</button></div></header>
 
 <div id="loginOverlay" class="login-overlay" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
  <form id="loginForm" class="login-card">
-  <div class="login-logo"><img src="royal-enterprise-logo.webp" alt="Royal Enterprise logo"></div>
-  <h2 id="loginTitle">Royal Enterprise Login</h2>
+  <div class="login-logo"><img src="iskcon-enterprise-logo.png" alt="ISKCON Enterprise logo"></div>
+  <h2 id="loginTitle">ISKCON Enterprise Login</h2>
   <p class="muted">Sign in to access invoice management.</p>
   <label for="loginUsername">Username</label>
   <input id="loginUsername" name="username" autocomplete="username" required placeholder="Enter username">
@@ -384,7 +421,7 @@ table{width:100%;border-collapse:collapse}th,td{border:1px solid #b9cbd8;padding
 
 <section id="settingsTab" class="tab">
 <div id="adminSessionBar"><div class="stat"><strong>Administrator access</strong><div class="muted">Only the administrator can edit these settings. Sessions end after 30 minutes of inactivity.</div></div></div>
-<div class="panel"><h2>Company / seller settings</h2><p class="muted">These fields are editable. The initial values are transcribed from your reference invoice; verify them before issuing a tax invoice.</p>
+<div class="panel"><h2>Company / seller settings</h2><p class="muted">These fields are editable. Enter and verify your legal business, GST and bank details before issuing a tax invoice.</p>
 <div class="grid two">
 <div><label>Company name</label><input id="sName"></div><div><label>Phone numbers</label><input id="sPhone"></div>
 <div><label>Address</label><textarea id="sAddress"></textarea></div><div><label>GSTIN</label><input id="sGst"></div>
@@ -413,7 +450,7 @@ table{width:100%;border-collapse:collapse}th,td{border:1px solid #b9cbd8;padding
 <footer class="developer-footer no-print" aria-label="Developer information">
   <div>Developed with <span aria-label="love">♥</span> by <strong>Upen Nathwani</strong></div>
   <div>Software Consultancy &amp; Professional Services · <a href="https://iskconpranami.github.io/SoftwareConsultancy/" target="_blank" rel="noopener noreferrer">Visit my website ↗</a></div>
-  <span class="footer-version">Royal Enterprise Invoice Generator · v4.7</span>
+  <span class="footer-version">ISKCON Enterprise Invoice Generator · v4.7</span>
 </footer>
 
 <script src="https://accounts.google.com/gsi/client" async defer></script>
@@ -477,7 +514,7 @@ $('loginForm').addEventListener('submit',async event=>{
      (digest===STAFF_PASSWORD_SHA256 || trimmedDigest===STAFF_PASSWORD_SHA256)){applyRole('staff',STAFF_USERNAME);return;}
   showLogin('Invalid username or password.');
  }catch(err){
-  console.error('Royal Enterprise login verification failed:',err);
+  console.error('ISKCON Enterprise login verification failed:',err);
   showLogin('Login verification failed in this browser. Refresh the page and try again over HTTPS.');
  }
 });
@@ -490,10 +527,10 @@ function requireAdmin(){
  return false;
 }
 
-const STORE='royalEnterpriseInvoiceAppV1';
+const STORE='iskconEnterpriseInvoiceAppV1';
 const defaultData={
- settings:{name:'Royal Enterprise',phone:'98250 37034 / 97129 37034',address:'00081/1/A/1/1, Ameri Compound, Nr. Ruby Photo Studio, Ram Rahim Tekra, B/H. Calico Mill, Behrampura, Ahmedabad - 380022',gst:'24ABJPR4452K1ZC',pan:'ABJPR4452K',bank:'Kotak Mahindra Bank',branch:'Narayan Nagar Road, Paldi',account:'7612625683',ifsc:'KKBK0002589',rate:18,state:'Gujarat (Code: 24)',sign:'Authorised Signatory'},
- customers:[],products:[],invoices:[],nextNumber:678,driveClientId:''
+ settings:{name:'ISKCON Enterprise',phone:'9825854915',address:'Junagadh, Gujarat, India',gst:'',pan:'',bank:'',branch:'',account:'',ifsc:'',rate:18,state:'Gujarat (Code: 24)',sign:'Authorised Signatory'},
+ customers:[],products:[],invoices:[],nextNumber:1,driveClientId:''
 };
 let db=loadDB(), items=[];
 function loadDB(){try{return {...structuredClone(defaultData),...JSON.parse(localStorage.getItem(STORE)||'{}')}}catch(e){return structuredClone(defaultData)}}
@@ -580,7 +617,7 @@ function renderItems(){
  });
  $('itemsInput').querySelector('tbody').innerHTML=rows.join('');
 }
-function nextInvoice(){ $('invoiceNo').value='RE/'+new Date().getFullYear()+'/'+String(db.nextNumber).padStart(4,'0');$('challanNo').value='';$('invoiceDate').value=todayISO();syncInvoiceDateDisplay();$('placeSupply').value=db.settings.state||'Gujarat';$('buyerName').value='';$('buyerPhone').value='';$('buyerGst').value='';$('buyerAddress').value='';$('buyerState').value='';$('freight').value=0;$('roundOff').value=0;$('taxMode').value='intra';$('gstRate').value=db.settings.rate||18;items=[];addItem();updateTotals()}
+function nextInvoice(){ $('invoiceNo').value='IE/'+new Date().getFullYear()+'/'+String(db.nextNumber).padStart(4,'0');$('challanNo').value='';$('invoiceDate').value=todayISO();syncInvoiceDateDisplay();$('placeSupply').value=db.settings.state||'Gujarat';$('buyerName').value='';$('buyerPhone').value='';$('buyerGst').value='';$('buyerAddress').value='';$('buyerState').value='';$('freight').value=0;$('roundOff').value=0;$('taxMode').value='intra';$('gstRate').value=db.settings.rate||18;items=[];addItem();updateTotals()}
 function customerList(){ $('customerNames').innerHTML=db.customers.map(c=>`<option value="${esc(c.name)}">`).join('');$('customerTable').querySelector('tbody').innerHTML=db.customers.map((c,i)=>`<tr><td>${esc(c.name)}</td><td>${esc(c.phone||'')}</td><td>${esc(c.gst||'')}</td><td>${esc(c.address||'')}</td><td>${esc(c.state||'')}</td><td><button class="secondary" data-cedit="${i}">Edit</button> <button class="danger" data-cdel="${i}">Delete</button></td></tr>`).join('')}
 function productList(){ $('productTable').querySelector('tbody').innerHTML=db.products.map((p,i)=>`<tr><td>${esc(p.name)}</td><td>${esc(p.hsn)}</td><td>${esc(p.unit)}</td><td>${money(p.rate)}</td><td><button class="secondary" data-padd="${i}">Add to invoice</button> <button class="danger" data-pdel="${i}">Delete</button></td></tr>`).join('')}
 function readSettings(){const s={};[['name','sName'],['phone','sPhone'],['address','sAddress'],['gst','sGst'],['pan','sPan'],['bank','sBank'],['branch','sBranch'],['account','sAccount'],['ifsc','sIfsc'],['rate','sRate'],['state','sState'],['sign','sSign']].forEach(([k,id])=>s[k]=$(id).value);return s}
@@ -641,7 +678,7 @@ function renderPreview(inv=invoiceData()){
  $('invoicePaper').innerHTML=`
  <div class="inv-top">
   <div class="inv-headline"><span>TAX INVOICE</span><span>Subject to Ahmedabad Jurisdiction</span><span></span></div>
-  <div class="inv-brandband"><div class="inv-logo"><img src="royal-enterprise-logo.webp" alt="Royal Enterprise logo"></div><div class="brand">Royal Enterprise</div><div class="inv-phone">M : ${esc(s.phone).replace(' / ','<br>')}</div></div>
+  <div class="inv-brandband"><div class="inv-logo"><img src="iskcon-enterprise-logo.png" alt="ISKCON Enterprise logo"></div><div class="brand">ISKCON Enterprise</div><div class="inv-phone">M : ${esc(s.phone).replace(' / ','<br>')}</div></div>
   <div class="inv-dealers">Authorised Dealers of :<br>Craft Board, Kappa Board, Duplex Board, Stiff Board, White Mill Board, Grey Board &amp; All Type of Boards</div>
   <div class="inv-address">${esc(s.address)}</div>
  </div>
@@ -828,7 +865,7 @@ async function shareInvoiceWhatsApp(){
    // Call navigator.share immediately, before any await or other async work.
    const sharePromise=navigator.share({
     files:[pendingWhatsAppPdf],
-    title:`Royal Enterprise Invoice ${pendingWhatsAppPdf.name}`,
+    title:`ISKCON Enterprise Invoice ${pendingWhatsAppPdf.name}`,
     text:pendingWhatsAppMessage
    });
    if(button){button.disabled=true;button.textContent='Opening share menu…'}
@@ -860,7 +897,7 @@ async function shareInvoiceWhatsApp(){
   alert('Please add the customer WhatsApp number in Customer Management or invoice Buyer Details.');
   return;
  }
- const message=`Hello ${inv.buyer.name}, please find attached your Royal Enterprise invoice ${inv.no} dated ${formatDateDisplay(inv.date)} for ${money(inv.totals.total)}. Thank you.`;
+ const message=`Hello ${inv.buyer.name}, please find attached your ISKCON Enterprise invoice ${inv.no} dated ${formatDateDisplay(inv.date)} for ${money(inv.totals.total)}. Thank you.`;
  const waUrl=`https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
  if(button){button.disabled=true;button.textContent='Preparing PDF…'}
  try{
@@ -905,13 +942,13 @@ async function uploadInvoiceToDrive(inv,source='manual'){
  setDriveStatus('Preparing invoice PDF and JSON backup…');
  try{
   const {year,month}=invoiceDateParts(inv);
-  const root=await getOrCreateDriveFolder('Royal Enterprise Invoices');
+  const root=await getOrCreateDriveFolder('ISKCON Enterprise Invoices');
   const yearFolder=await getOrCreateDriveFolder(year,root);
   const monthFolder=await getOrCreateDriveFolder(month,yearFolder);
   const base=invoiceFileBase(inv);
   const pdfBlob=await createInvoicePdfBlob(inv);
   const jsonPayload={
-   app:'Royal Enterprise GST Invoice Generator',
+   app:'ISKCON Enterprise GST Invoice Generator',
    schemaVersion:1,
    exportedAt:new Date().toISOString(),
    company:structuredClone(db.settings),
@@ -1028,7 +1065,7 @@ $('saveDriveConfigBtn').onclick=()=>{if(!requireAdmin())return;db.driveClientId=
 $('connectDriveBtn').onclick=connectDrive;
 $('disconnectDriveBtn').onclick=disconnectDrive;
 $('historyTable').addEventListener('click',e=>{let i=e.target.dataset.hview;if(i!==undefined){loadInvoice(+i);showTab('previewTab')}i=e.target.dataset.hupload;if(i!==undefined){uploadInvoiceToDrive(db.invoices[+i],'manual')}i=e.target.dataset.hedit;if(i!==undefined){loadInvoice(+i);showTab('editorTab')}i=e.target.dataset.hdel;if(i!==undefined&&confirm('Delete this invoice from history?')){db.invoices.splice(+i,1);persist();renderHistory()}});
-$('exportDataBtn').onclick=()=>{const blob=new Blob([JSON.stringify(db,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='royal-enterprise-invoice-backup.json';a.click();URL.revokeObjectURL(a.href)};
+$('exportDataBtn').onclick=()=>{const blob=new Blob([JSON.stringify(db,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='iskcon-enterprise-invoice-backup.json';a.click();URL.revokeObjectURL(a.href)};
 $('importData').onchange=async e=>{try{const data=JSON.parse(await e.target.files[0].text());if(!data.settings||!Array.isArray(data.invoices)||!Array.isArray(data.customers)||!Array.isArray(data.products))throw Error();db=data;persist();fillSettings();customerList();productList();renderHistory();alert('Backup imported.')}catch(err){alert('Invalid backup file.')}e.target.value=''};
 $('buyerName').addEventListener('change',()=>{const c=db.customers.find(x=>x.name.toLowerCase()===$('buyerName').value.toLowerCase());if(c){$('buyerPhone').value=c.phone||'';$('buyerGst').value=c.gst;$('buyerAddress').value=c.address;$('buyerState').value=c.state}});
 function initProductDropdowns(){
